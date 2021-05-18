@@ -1,6 +1,7 @@
 ## 4.1 Sensor Integration
 
 Device   | Sensor | Register Address
+---------|--------|-----------------
 Thingy52 | CCS811 | 0x5A
 
 **CCS811 (Digital Gas Sensor)**  
