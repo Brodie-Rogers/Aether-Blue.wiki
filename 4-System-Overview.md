@@ -13,8 +13,8 @@ See below for the flowchart of the PC software:
 ![PC software flowchart](https://user-images.githubusercontent.com/84298505/118585144-a510e200-b7db-11eb-88ae-796950168a4e.png)
 
 See below for the flowchart of the Base node:  
-![Base Node Flowchart](https://user-images.githubusercontent.com/84298505/118585192-bd80fc80-b7db-11eb-8f40-59df11e7fdf2.png)
+![Base Node Flowchart](https://user-images.githubusercontent.com/84298505/118585192-bd80fc80-b7db-11eb-8f40-59df11e7fdf2.png)  
 
-See below for the flowchart of the Sensor node:
-![Sensor Node Flowchart](https://user-images.githubusercontent.com/84298505/118585257-da1d3480-b7db-11eb-8dde-4291d8596203.png)
+See below for the flowchart of the Sensor node:  
+![Sensor Node Flowchart](https://user-images.githubusercontent.com/84298505/118585257-da1d3480-b7db-11eb-8dde-4291d8596203.png)  
 
