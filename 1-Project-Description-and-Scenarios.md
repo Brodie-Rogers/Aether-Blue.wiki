@@ -1,4 +1,4 @@
-# Project Description
+## 1.1 Project Description
 
 This project aims to implement a room occupancy sensing system that uses on-board Thingy52 environmental sensors to measure the number of people in a room. This project has real-world relevance with current social restrictions in place that limit the number of people allowed in indoor spaces. A series of sensor nodes will be placed around the room and read CO2 and TVOC levels which will be relayed back to a base node using BLE communication and serialised for processing on a PC using a machine learning model to determine the room occupancy.
 
@@ -8,7 +8,7 @@ This project aims to implement a room occupancy sensing system that uses on-boar
 * The LEDs on the Thingy52 devices will blink at a rate which is proportional to the current CO2 levels being detected in the monitored room. Faster blinking means that the CO2 levels are higher.
 * If maximum occupancy count is reached, the Thingy52 devices will be informed to blink the LED as red or green otherwise.
 
-# Project Scenarios
+## 1.2 Project Scenarios
 
 * This project can be implemented in rooms and indoor areas such as small stores where there are restrictions on maximum occupancy at any one time.
 * Will alert people outside of room/store whether they can enter the room.
