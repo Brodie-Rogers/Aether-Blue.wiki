@@ -1,4 +1,4 @@
-## 4.1 Sensor Integration
+## 5.0 Sensor Integration
 
 Device   | Sensor | Register Address
 ---------|--------|-----------------
