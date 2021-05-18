@@ -1,4 +1,4 @@
-# 1.0 Team Members
+## 1.0 Team Members
 
 The following team members are contributing to the project Aether-Blue.
 Name          | Student ID | Email
