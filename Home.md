@@ -11,4 +11,4 @@ This project aims to implement a room occupancy sensing system that uses on-boar
 # Project Scenarios
 
 * This project can be implemented in rooms and indoor areas such as small stores where there are restrictions on maximum occupancy at any one time.
-* Web Dashboard can show CO2/TVOC levels and occupancy count which can be used to monitor multiple rooms/stores from an external monitoring centre.
+* Web Dashboard can show CO2/TVOC levels and occupancy count which can be used to monitor multiple rooms/stores from an external monitoring centre if a number of these systems are implemented.
