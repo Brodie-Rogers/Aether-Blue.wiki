@@ -1,4 +1,4 @@
-## 1.0 Team Members
+## 2.0 Team Members
 
 The following team members are contributing to the project Aether-Blue.
 Name          | Student ID | Email
@@ -6,7 +6,7 @@ Name          | Student ID | Email
 Riley Norris  | 44781796   | riley.norris@uqconnect.edu.au
 Brodie Rogers | 45299823   | brodie.rogers@uq.net.au
 
-## 1.1 Team Roles
+## 2.1 Team Roles
 
 ### Riley Norris
 I am responsible for the PC side software from decoding serial sensor values to determining the room occupancy count. This includes creating a script for data collection from sensors to create a machine learning dataset. Role also includes setting up the machine learning models and tuning with different parameters, data manipulation and smoothing with filters. I am also responsible for displaying information to the PC GUI and compressing data for upload to the web dashboard.
