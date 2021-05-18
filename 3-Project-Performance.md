@@ -1,4 +1,4 @@
-## 2.1 Project Performance
+## 3.0 Project Performance
 
 The performance of the project will be measured using a number of metrics to determine the overall quality of the project outcome. The key-performance indicators used to measure this are displayed below:
 
