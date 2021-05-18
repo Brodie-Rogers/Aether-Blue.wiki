@@ -1,4 +1,4 @@
-## 5.1 Wireless Network Communication
+## 6.0 Wireless Network Communication
 
 The wireless network model being used for this project is Bluetooth Low-Energy (BLE) implemented as a Broadcast/Observer model.  
 Thingy52 sensor nodes will broadcast sensor values to a nRF52840 Dongle at the same rate that sensor values are read from the device.  
