@@ -20,6 +20,6 @@ Created gradient boosted decision tree (GBDT) model and did k-fold cross validat
 Setup red/green LEDs based on occupancy count for Thingy52 and Particle Argon | 26/05/2021
 Setup HTS221 (Temperature and Humidity) sensor and pushing to dashboard | 27/05/2021
 Created variable Thingy52 blink rate based on CO2 levels | 27/05/2021
-
+Created poster for Aether-Blue project | 27/05/2021
 
 
