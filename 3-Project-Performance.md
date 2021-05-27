@@ -8,4 +8,4 @@ Reliable Bluetooth Network                                          | Working   
 Reliable Sensor Data Retrieval                                      | Working               | Stable 4Hz Reading (maximum)
 Model can be easily adapted to various room sizes                   | Further Work Required | Model is suitably accurate within rooms with volume < 20% greater than max training room size
 Model can correctly determine room occupancy count                  | Further Work Required | 20% Error for room count
-System can alert room occupants of possible breach of room capacity | Further Work Required | Blink red LED on Thingy52 and set red LED on Argon at door
+System can alert room occupants of possible breach of room capacity | Working               | Blink red LED on Thingy52 and set red LED on Argon at door
